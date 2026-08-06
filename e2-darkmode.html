@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Modo Chilli </title>
+</head>
+<body>
+    <div id="caja-estado" style="padding: 20px; transition: all 0.3s ease;">
+        <h3 id="titulo-estado"> Modo Actual </h3>
+        <button id="btn-cambiar"> Cambiar Estado </button>
+    </div>
+    <script>
+        // Paso 1. Declarar Variables y estados
+        let esModoOscuro = true;
+
+        const colorFondoOscuro = "#1e1e1e";
+        const colorTextoOscuro = "#ffffff";
+
+        const colorFondoClaro = "#f4f4f4";
+        const colorTextoClaro = "#333333";
+
+        // 2. Seleccionar elemento html
+        const caja = document.getElementById("caja-estado");
+        const titulo = document.getElementById("titulo-estado");
+         
+
+        // Paso 3. Aplicacion de variables
+        if(esModoOscuro){
+
+            caja.style.backgroundColor = colorFondoOscuro;
+            caja.style.color = colorTextoOscuro;
+            titulo.textContent = "Modo Oscuro Activado "
+        } else{
+            caja.style.backgroundColor = colorFondoClaro;
+            caja.style.color = colorTextoClaro;
+            titulo.textContent = "Modo Claro Activado "
+        }
+
+        // Paso 4. Agregar evento al boton
+        const boton = document.getElementById("btn-cambiar");
+        boton.addEventListener("click", function(){
+            esModoOscuro  = !esModoOscuro;// true -> false, false -> true 
+          if(esModoOscuro){
+            caja.style.backgroundColor = colorFondoOscuro;
+            caja.style.color = colorTextoOscuro;
+            titulo.textContent = "Modo Oscuro Activado "
+        } else{
+            caja.style.backgroundColor = colorFondoClaro;
+            caja.style.color = colorTextoClaro;
+            titulo.textContent = "Modo Claro Activado "
+        }
+
+        } );
+    </script>
+</body>
+</html>

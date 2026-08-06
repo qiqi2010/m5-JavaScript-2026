@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Listas</title>
+</head>
+<body>
+    <h1>Ejemplo de listas en JS</h1>
+    <script>
+        const lenguajes = ['JavaScript', 'Python', 'TypeSript']
+        //alert(lenguajes[0]);
+        // Las listas tienen metodos para manipularlos
+        lenguajes.push('Go');
+        lenguajes.unshift('C++');
+
+        console.log(lenguajes[2].toUpperCase());
+        alert("La longitud de lalista es: " + lenguajes.length);
+        for (let i = 0; i < lenguajes.length; i++){
+            alert( "Lenguaje" + ( i + 1 ) + " : " + lenguajes[i]);
+        }
+
+       // const lenguajesEnMayusculas = lenguajes.map(lenguaje => lenguaje. toUpperCase());
+        // alert(lenguajesEnMayusculas);
+
+
+    </script>
+    
+</body>
+</html>

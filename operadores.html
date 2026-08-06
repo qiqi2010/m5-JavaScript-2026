@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INTRO JS</title>
+</head>
+<body>
+    <h1>Introduccion a JavaScript</h1>
+    <hr>
+    <h2>Operadores aritméticos</h2>
+    <div id="contenedor">
+    </div>
+
+    <script>
+        const nuevoParrafo = document.createElement("p");
+        let numero1 = 10;
+        let numero2 = 5;
+        let resultado = numero1 + numero2;
+         //suma, restas, producto, division, modulo.
+
+         nuevoParrafo.textContent = `El resultado de la suma es: ${resultado}`;
+         document.body.appendChild(nuevoParrafo);
+
+         numero1 = 50;
+         numero2 = 80;
+         resultado = numero1 * numero2; //producto
+
+         const nuevoParrafo2 = document.createElement("p");
+         nuevoParrafo2.textContent = "El resultado del producto es: " + resultado;
+         document.body.appendChild(nuevoParrafo2);
+
+         const contenedor = document.getElementById("contenedor");
+
+         for (let x = 1; x <= 3; x++){
+            const nuevoParrafo3 = document.createElement("p");
+            nuevoParrafo3.textContent = "Este es el parrafo Nro.:" + x;
+            contenedor.appendChild(nuevoParrafo3)
+         }
+
+    </script>
+</body>
+</html>

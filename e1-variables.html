@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 1</title>
+</head>
+<body>
+    <!-- Nomenclaturas de  codificacion:
+     - CamelCase: nombreUsuario, puntosXP, rolUsuarios
+     - Snake Case: nombre_usuario, puntos_xp, rol_usuario
+     - Kebab Case: nombre-usuario, puntos-xp, rol-usuario
+     - Pascal Case: NombreUsuario, PuntosXP, RolUsuario
+    -->
+    <div
+    id="tarjeta-perfil"
+    style="border: 2px solid #333; padding:15px; width: 250px; font-family: sans-serif;">
+    <h2 id="nombre-usuario">Cargando...</h2>
+    <p >Rol: <strong id="rol-usuario">---</strong></p>
+    <p>Puntos de experiencia: <span id="puntos-xp">0</span></p>
+    </div>
+    <script>
+        // --- JavaScript Variables ---
+        // 1. Declaraciones de variables
+        const nombre = "Qiana Galeano"
+        const rol = "Desarrollador Web"
+        let experienciaXP = 1500;
+
+        // 2. Seleccionar Elementos html
+        const elementoNombre = document.getElementById("nombre-usuario");
+        const elementoRol = document.getElementById("rol-usuario");
+        const elementoXP = document.getElementById("puntos-xp");
+
+        // 3. Asignar valorar a los elemtos html
+        elementoNombre.textContent = nombre;
+        elementoRol.textContent = rol;
+        elementoXP.textContent = `${experienciaXP} pts`;
+    </script>
+</body>
+</html>
